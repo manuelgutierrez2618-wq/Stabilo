@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="4"
+        android:translateY="4">
+        <!-- Outer Spoon Head Bowl -->
+        <path
+            android:fillColor="#3B7A75"
+            android:pathData="M50,14 C30,14 22,32 22,50 C22,66 33,77 45,80 L45,92 C45,93.5 46.5,95 48,95 L52,95 C53.5,95 55,93.5 55,92 L55,80 C67,77 78,66 78,50 C78,32 70,14 50,14 Z" />
+
+        <!-- Inner Bowl Highlight -->
+        <path
+            android:fillColor="#4F9690"
+            android:pathData="M50,19 C34,19 28,33 28,50 C28,63 37,73 47,76 L47,79 L53,79 L53,76 C63,73 72,63 72,50 C72,33 66,19 50,19 Z" />
+
+        <!-- Waves -->
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2.5"
+            android:strokeLineCap="round"
+            android:pathData="M41,45 Q50,37 59,45" />
+
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2.5"
+            android:strokeLineCap="round"
+            android:pathData="M35,53 Q50,43 65,53" />
+
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2.5"
+            android:strokeLineCap="round"
+            android:pathData="M31,61 Q50,49 69,61" />
+
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M50,36 A3,3 0 1,0 50,36.1 Z" />
+    </group>
+</vector>
